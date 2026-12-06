@@ -1,6 +1,6 @@
 {
     "versions": {
-        "26.10": "https://ubuntu.com/download/desktop/thank-you?version=26.10&architecture=amd64",
-        "26.04": "https://ubuntu.com/download/desktop/thank-you?version=26.04.1&architecture=amd64&lts=true"
+        "26.10": "https://releases.ubuntu.com/26.10/ubuntu-26.10-desktop-amd64.iso",
+        "26.04": "https://releases.ubuntu.com/26.10/ubuntu-26.10-desktop-amd64.iso"
     }
 }
