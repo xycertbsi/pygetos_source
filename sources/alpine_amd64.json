@@ -1,0 +1,6 @@
+{
+    "versions": {
+        "3.24": "https://dl-cdn.alpinelinux.org/alpine/v3.24/releases/x86_64/alpine-standard-3.24.0-x86_64.iso",
+        "3.25": "https://dl-cdn.alpinelinux.org/alpine/v3.25/releases/x86_64/alpine-standard-3.25.0-x86_64.iso"
+    }
+}
