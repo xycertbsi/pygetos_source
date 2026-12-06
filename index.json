@@ -1,0 +1,8 @@
+{
+    "dists": [
+        "debian",
+        "ubuntu",
+        "archlinux",
+        "alpine"
+    ] 
+}
